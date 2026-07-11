@@ -1,0 +1,134 @@
+{
+  "xor_clean": {
+    "loss_initiale": 0.2476363134326636,
+    "loss_finale": 0.000238725695955095,
+    "probas_finales": [
+      0.014957699918526647,
+      0.9812103624028817,
+      0.991671808408373,
+      0.017563871517612354
+    ],
+    "classes_finales": [
+      0,
+      1,
+      1,
+      0
+    ]
+  },
+  "xor_noisy": {
+    "train_size": [
+      320,
+      2
+    ],
+    "test_size": [
+      80,
+      2
+    ],
+    "loss_finale": 0.0667947060081727,
+    "TP": 30,
+    "TN": 38,
+    "FP": 8,
+    "FN": 4,
+    "accuracy": 0.85,
+    "precision": 0.7894736842105263,
+    "recall": 0.8823529411764706,
+    "f1": 0.8333333333333333,
+    "auc": 0.9088874680306905
+  },
+  "influence_lr": [
+    {
+      "lr": 0.01,
+      "loss_finale": 0.22989421003570273,
+      "accuracy_test": 0.5625
+    },
+    {
+      "lr": 0.05,
+      "loss_finale": 0.10819769188899964,
+      "accuracy_test": 0.825
+    },
+    {
+      "lr": 0.1,
+      "loss_finale": 0.08434918430994823,
+      "accuracy_test": 0.8875
+    },
+    {
+      "lr": 0.5,
+      "loss_finale": 0.07188720259166326,
+      "accuracy_test": 0.8375
+    },
+    {
+      "lr": 1.0,
+      "loss_finale": 0.06953917314379227,
+      "accuracy_test": 0.85
+    },
+    {
+      "lr": 2.0,
+      "loss_finale": 0.06679563975887312,
+      "accuracy_test": 0.85
+    }
+  ],
+  "influence_hidden": [
+    {
+      "hidden": 1,
+      "loss_finale": 0.20288148364454064,
+      "accuracy_test": 0.7125
+    },
+    {
+      "hidden": 2,
+      "loss_finale": 0.1047508098175423,
+      "accuracy_test": 0.8125
+    },
+    {
+      "hidden": 3,
+      "loss_finale": 0.07032433644177415,
+      "accuracy_test": 0.85
+    },
+    {
+      "hidden": 5,
+      "loss_finale": 0.06150671224123032,
+      "accuracy_test": 0.8875
+    },
+    {
+      "hidden": 10,
+      "loss_finale": 0.06052416057719188,
+      "accuracy_test": 0.8875
+    },
+    {
+      "hidden": 20,
+      "loss_finale": 0.060242478797314515,
+      "accuracy_test": 0.8875
+    }
+  ],
+  "influence_activation": [
+    {
+      "activation": "Tanh",
+      "loss_finale": 0.07032433644177415,
+      "accuracy_test": 0.85
+    },
+    {
+      "activation": "Relu",
+      "loss_finale": 0.06292095461674418,
+      "accuracy_test": 0.8875
+    },
+    {
+      "activation": "LeakyRelu",
+      "loss_finale": 0.0616288595979162,
+      "accuracy_test": 0.8875
+    },
+    {
+      "activation": "Sigmoid_stable",
+      "loss_finale": 0.07572376744276445,
+      "accuracy_test": 0.8375
+    },
+    {
+      "activation": "Sofplus",
+      "loss_finale": 0.061628680164939456,
+      "accuracy_test": 0.8875
+    },
+    {
+      "activation": "ELU",
+      "loss_finale": 0.060619522321458306,
+      "accuracy_test": 0.8875
+    }
+  ]
+}
